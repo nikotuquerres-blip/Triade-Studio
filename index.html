@@ -4,12 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Triade Studio | Agencia Multimedia Profesional</title>
-    <!-- Solamente llamamos a style.css que ya contiene todo resuelto -->
     <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
 
-    <!-- MENÚ DE NAVEGACIÓN -->
     <header class="header-navigation">
         <div class="nav-container">
             <div class="logo-brand">Triade <span>Studio</span></div>
@@ -28,8 +26,10 @@
         </div>
     </header>
 
-    <!-- HERO PRINCIPAL CON IMAGEN PREMIUM DE PICSUM -->
-    <section class="hero-story" style="background-image: url('https://picsum.photos/id/180/1920/1080?blur=1');">
+    <section class="hero-story">
+        <video class="hero-video-bg" autoplay loop muted playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-futuristic-subway-station-with-neon-lights-44123-large.mp4" type="video/mp4">
+        </video>
         <div class="hero-body">
             <span class="hero-tagline">DISEÑO MULTIMEDIA & AUDIOVISUAL DE ÉLITE</span>
             <h1 class="hero-title">CONSTRUIMOS NARRATIVAS DE ALTA FIDELIDAD</h1>
@@ -42,7 +42,6 @@
     </section>
 
     <main>
-        <!-- SECCIÓN 1: MANIFIESTO / ENFOQUE -->
         <section class="story-section">
             <div class="narrative-block">
                 <div class="narrative-text">
@@ -52,12 +51,11 @@
                     <p>En Triade Studio operamos como tu filtro de excelencia. Desarrollamos videos cinematográficos, marcas sólidas y productos digitales limpios de distracciones, garantizando una conexión inmediata con tu audiencia.</p>
                 </div>
                 <div class="narrative-image-wrap">
-                    <img src="https://picsum.photos/id/250/900/600" alt="Producción audiovisual profesional">
+                    <img src="https://images.unsplash.com/photo-1542744094-3a31f103e35f?auto=format&fit=crop&w=900&q=80" alt="Producción audiovisual profesional">
                 </div>
             </div>
         </section>
 
-        <!-- SECCIÓN 2: MÉTRICAS DE IMPACTO -->
         <section class="story-section" style="padding-top: 0; padding-bottom: 0;">
             <div class="counter-grid">
                 <div class="counter-item">
@@ -79,32 +77,44 @@
             </div>
         </section>
 
-        <!-- SECCIÓN 3: TRABAJOS DESTACADOS -->
         <section class="story-section">
             <div class="section-header">
-                <span class="section-tag">PORTAFOLIO</span>
+                <span class="section-tag">PORTAFOLIO RECIENTE</span>
                 <h2 class="section-title">PRODUCCIONES CON IDENTIDAD</h2>
             </div>
             
             <div class="portfolio-grid">
                 <div class="portfolio-item">
-                    <img src="https://picsum.photos/id/443/900/600" alt="Campaña Audiovisual">
+                    <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="Campaña Audiovisual">
                     <div class="portfolio-overlay">
                         <span>Dirección de Fotografía / Video Corto</span>
                         <h3>Campañas de Micro-Contenido Vertical</h3>
                     </div>
                 </div>
                 <div class="portfolio-item">
-                    <img src="https://picsum.photos/id/60/900/600" alt="Diseño de Identidad Corporativa">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=900&q=80" alt="Diseño de Identidad Corporativa">
                     <div class="portfolio-overlay">
                         <span>Branding & Packaging</span>
                         <h3>Identidades de Impacto Competitivo</h3>
                     </div>
                 </div>
+                <div class="portfolio-item" style="margin-top: 2rem;">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="Modelado de Interfaces">
+                    <div class="portfolio-overlay">
+                        <span>Diseño UI/UX Minimalista</span>
+                        <h3>Estructuras Digitales de Alta Fidelidad</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item" style="margin-top: 2rem;">
+                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="Sesión Fotográfica Profesional">
+                    <div class="portfolio-overlay">
+                        <span>Fotografía de Producto</span>
+                        <h3>Manejo Óptico Avanzado y Regla de Tercios</h3>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- SECCIÓN 4: TESTIMONIOS -->
         <section class="story-section">
             <div class="section-header">
                 <span class="section-tag">CONFIANZA</span>
@@ -137,7 +147,6 @@
         </section>
     </main>
 
-    <!-- PIE DE PÁGINA (FOOTER DE ALTO CONTRASTE) -->
     <footer class="footer-studio">
         <div class="footer-content">
             <div class="footer-manifesto">
@@ -164,6 +173,5 @@
         </div>
     </footer>
 
-    <script src="JS/main.js"></script>
 </body>
 </html>

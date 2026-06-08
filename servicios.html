@@ -11,71 +11,123 @@
     <header class="header-navigation">
         <div class="nav-container">
             <div class="logo-brand">Triade <span>Studio</span></div>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="sobre_nosotros.html">Sobre Nosotros</a></li>
-                    <li><a href="servicios.html">Servicios</a></li>
-                    <li><a href="ofertas.html">Ofertas</a></li>
-                    <li><a href="contacto.html">Contacto</a></li>
-                </ul>
-            </nav>
+            <div class="nav-menu-wrapper">
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="sobre_nosotros.html">Sobre Nosotros</a></li>
+                        <li><a href="servicios.html" class="active">Servicios</a></li>
+                        <li><a href="ofertas.html">Ofertas</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+                <a href="contacto.html" class="btn-nav-action">Cotizar</a>
+            </div>
         </div>
     </header>
 
-    <section class="hero-story" style="background-image: url('https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1920&q=80');">
+    <section class="hero-story hero-contact-header">
+        <video class="hero-video-bg" autoplay loop muted playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-designer-working-on-a-tablet-41861-large.mp4" type="video/mp4">
+        </video>
         <div class="hero-body">
-            <span class="hero-tagline">CAPACIDADES</span>
-            <h1 class="hero-title">SOLUCIONES MULTIMEDIA SIN ADORNOS</h1>
-            <p class="hero-description">Estructuramos un abanico técnico enfocado en dotar a tu propuesta de un look contemporáneo y directo.</p>
+            <span class="hero-tagline">CAPACIDADES TÉCNICAS</span>
+            <h1 class="hero-title">LO QUE CONSTRUIMOS</h1>
+            <p class="hero-description">Explora nuestra gama de soluciones profesionales integradas en diseño de identidad, ingeniería visual y producciones cinematográficas de alta fidelidad.</p>
         </div>
     </section>
 
-    <main class="story-section">
-        <div class="section-header">
-            <span class="section-tag">ÁREAS DE ACCIÓN</span>
-            <h2 class="section-title">NUESTROS SERVICIOS</h2>
+    <main>
+        <section class="story-section">
+            <div class="section-header">
+                <span class="section-tag">SOLUCIONES INTEGRALES</span>
+                <h2 class="section-title">LÍNEAS DE EJECUCIÓN</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="client-info" style="margin-bottom: 1.5rem;">
+                        <h4>Branding & Packaging</h4>
+                        <span>Identidad Corporativa Completa</span>
+                    </div>
+                    <p>Diseñamos logotipos, manuales de marca tipográficos e industriales. Estructuramos empaques ecológicos y etiquetas con un balance cromático óptimo y limpio para destacar en anaqueles físicos o digitales.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="client-info" style="margin-bottom: 1.5rem;">
+                        <h4>Producción Audiovisual 4K</h4>
+                        <span>Cinematografía Comercial</span>
+                    </div>
+                    <p>Rodaje de alta definición, spots promocionales y videos corporativos. Controlamos meticulosamente la dirección de arte, iluminación en horas clave (Golden Hour) y postproducción de color avanzada.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="client-info" style="margin-bottom: 1.5rem;">
+                        <h4>Contenido Vertical Pro</h4>
+                        <span>Formatos 9:16 Optimizados</span>
+                    </div>
+                    <p>Especialistas en la transición analítica al formato vertical para dispositivos móviles. Diseñamos micro-contenido dinámico (Reels, TikToks) enfocado en la retención visual inmediata de la audiencia.</p>
+                </div>
+            </div>
+
+            <div class="testimonials-grid" style="margin-top: 2.5rem;">
+                <div class="testimonial-card">
+                    <div class="client-info" style="margin-bottom: 1.5rem;">
+                        <h4>Diseño de Interfaz UI/UX</h4>
+                        <span>Estructuras Digitales Limpias</span>
+                    </div>
+                    <p>Modelado y prototipado de aplicaciones móviles y sitios web minimalistas. Priorizamos la usabilidad, tipografías geométricas nítidas y fondos oscuros con un alto contraste ergonómico.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="client-info" style="margin-bottom: 1.5rem;">
+                        <h4>Fotografía Técnica</h4>
+                        <span>Composición de Producto</span>
+                    </div>
+                    <p>Captura fotográfica profesional bajo la regla de tercios y manejo estricto de profundidad de campo. Ideal para catálogos comerciales, portafolios ejecutivos y editoriales de diseño.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="client-info" style="margin-bottom: 1.5rem;">
+                        <h4>Consultoría de Campañas</h4>
+                        <span>Asesoría de Impacto Visual</span>
+                    </div>
+                    <p>Analizamos las tendencias visuales de tu nicho comercial. Diagnosticamos canales, optimizamos tus activos multimedia actuales y planificamos calendarios editoriales de alta retención.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="image-showcase-grid" style="max-width: var(--max-width-container); margin: 0 auto 5rem auto; padding: 0 2rem;">
+            <div class="showcase-asset">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="Análisis de retención">
+            </div>
+            <div class="showcase-asset">
+                <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=600&q=80" alt="Maquetación de interfaces">
+            </div>
+            <div class="showcase-asset">
+                <img src="https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=600&q=80" alt="Proceso de diseño puro">
+            </div>
+            <div class="showcase-asset">
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80" alt="Consultoría técnica corporativa">
+            </div>
         </div>
 
-        <div class="cards-grid">
-            <div class="card-item">
-                <div class="card-img-holder">
-                    <img src="https://images.unsplash.com/photo-1622737133809-d95047b9e673?auto=format&fit=crop&w=600&q=80" alt="Edición audiovisual">
-                </div>
-                <div class="card-info">
-                    <div class="card-icon">🎬</div>
-                    <h3>PRODUCCIÓN AUDIOVISUAL</h3>
-                    <p>Rodaje de alta fidelidad, edición estructural impecable y metrajes verticales optimizados para capturar la atención en segundos.</p>
+        <section class="story-section" style="padding-top: 0; text-align: center;">
+            <div class="counter-grid" style="grid-template-columns: 1fr; padding: 5rem 2rem;">
+                <span class="section-tag" style="margin-bottom: 1.5rem;">¿TIENES UN REQUERIMIENTO ESPECIAL?</span>
+                <h3 style="font-size: 2.2rem; margin-bottom: 2rem; text-transform: uppercase;">Creamos flujos técnicos a la medida de tu marca</h3>
+                <div>
+                    <a href="contacto.html" class="btn-primary">Solicitar Consultoría Técnica</a>
                 </div>
             </div>
-            <div class="card-item">
-                <div class="card-img-holder">
-                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="Diseño moderno">
-                </div>
-                <div class="card-info">
-                    <div class="card-icon">📐</div>
-                    <h3>DISEÑO DE IDENTIDAD</h3>
-                    <p>Creación de logotipos y marcas con un balance estricto, limpieza en tipografía tipográfica y layouts elegantes.</p>
-                </div>
-            </div>
-            <div class="card-item">
-                <div class="card-img-holder">
-                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="Diseño de pantallas e interfaces">
-                </div>
-                <div class="card-info">
-                    <div class="card-icon">🖥️</div>
-                    <h3>DISEÑO INTERACTIVO</h3>
-                    <p>Modelado y maquetación web fluida con una usabilidad impecable. Experiencias digitales directas y sin fricciones.</p>
-                </div>
-            </div>
-        </div>
+        </section>
     </main>
 
     <footer class="footer-studio">
         <div class="footer-content">
             <div class="footer-manifesto">
                 <div class="logo-brand">Triade <span>Studio</span></div>
-                <p>Potenciamos la comunicación visual mediante la confluencia de diseño de vanguardia, tecnología audiovisual avanzada y la fuerza del storytelling moderno.</p>
+                <p>Potenciamos la comunicación visual corporativa mediante la confluencia de diseño de vanguardia, tecnología de edición avanzada y la fuerza del storytelling moderno.</p>
             </div>
             <div class="footer-links">
                 <h4>Explora</h4>
@@ -86,16 +138,16 @@
                 </ul>
             </div>
             <div class="footer-contact">
-                <h4>Contacto</h4>
+                <h4>Contacto Directo</h4>
                 <p>contacto@triadestudio.com</p>
                 <p>Tulcán, Ecuador</p>
             </div>
         </div>
         <div class="footer-bottom">
             <p>&copy; 2026 Triade Studio. Todos los derechos reservados.</p>
+            <p>Diseño & Estructura de Alta Fidelidad</p>
         </div>
     </footer>
 
-    <script src="JS/main.js"></script>
 </body>
 </html>

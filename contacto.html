@@ -11,54 +11,98 @@
     <header class="header-navigation">
         <div class="nav-container">
             <div class="logo-brand">Triade <span>Studio</span></div>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="sobre_nosotros.html">Sobre Nosotros</a></li>
-                    <li><a href="servicios.html">Servicios</a></li>
-                    <li><a href="ofertas.html">Ofertas</a></li>
-                    <li><a href="contacto.html">Contacto</a></li>
-                </ul>
-            </nav>
+            <div class="nav-menu-wrapper">
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="sobre_nosotros.html">Sobre Nosotros</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="ofertas.html">Ofertas</a></li>
+                        <li><a href="contacto.html" class="active">Contacto</a></li>
+                    </ul>
+                </nav>
+                <a href="contacto.html" class="btn-nav-action">Cotizar</a>
+            </div>
         </div>
     </header>
 
-    <section class="hero-story" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80');">
+    <section class="hero-story hero-contact-header">
+        <video class="hero-video-bg" autoplay loop muted playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-skyscrapers-of-a-huge-city-at-sunset-41775-large.mp4" type="video/mp4">
+        </video>
         <div class="hero-body">
-            <span class="hero-tagline">COLABORACIÓN</span>
-            <h1 class="hero-title">CONECTA TU IDEA CON NUESTRO ESTUDIO</h1>
-            <p class="hero-description">Establece tus objetivos comerciales y nosotros nos encargamos de darles una estructura visual sólida.</p>
+            <span class="hero-tagline">Canal Directo Corporativo</span>
+            <h1 class="hero-title">Iniciar Viaje</h1>
+            <p class="hero-description">Completa la hoja de requerimientos multimedia y un productor ejecutivo se pondrá en contacto contigo en menos de 24 horas.</p>
         </div>
     </section>
 
     <main class="story-section">
-        <div class="section-header">
-            <span class="section-tag">CANAL DIRECTO</span>
-            <h2 class="section-title">INICIAR VIAJE</h2>
+        <div class="contact-layout-grid">
+            
+            <div class="agency-info-cards">
+                <div class="info-card-item">
+                    <h4>Atención Digital</h4>
+                    <p>contacto@triadestudio.com</p>
+                    <span>Escríbenos directamente para alianzas comerciales o propuestas de proyectos.</span>
+                </div>
+                
+                <div class="info-card-item">
+                    <h4>Estudio Central</h4>
+                    <p>Tulcán, Carchi, Ecuador</p>
+                    <span>Coordinación presencial y rodaje bajo agendamiento técnico previo.</span>
+                </div>
+                
+                <div class="info-card-item">
+                    <h4>Disponibilidad Operativa</h4>
+                    <p>Lunes a Viernes</p>
+                    <span>09:00 AM - 06:00 PM (GMT-5)</span>
+                </div>
+            </div>
+
+            <div class="premium-form-wrapper">
+                <form action="#" method="POST">
+                    <div class="form-group-block">
+                        <label for="client-name">Nombre Comercial o Personal</label>
+                        <input type="text" id="client-name" name="name" placeholder="Ej. Tu Nombre o Empresa" required>
+                    </div>
+
+                    <div class="form-group-block">
+                        <label for="client-email">Dirección de Correo Electrónico</label>
+                        <input type="email" id="client-email" name="email" placeholder="tu@correo.com" required>
+                    </div>
+
+                    <div class="form-group-block">
+                        <label for="project-details">Detalles del Proyecto Multimedia</label>
+                        <textarea id="project-details" name="message" placeholder="¿Qué piezas audiovisuales o necesidades de diseño buscas resolver con Triade Studio?..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Enviar Datos al Estudio</button>
+                </form>
+            </div>
         </div>
 
-        <form class="form-container">
-            <div class="form-group">
-                <label for="name">Nombre Comercial o Personal</label>
-                <input type="text" id="name" class="form-control" placeholder="Ej. Tu Nombre" required>
+        <div class="image-showcase-grid">
+            <div class="showcase-asset">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Edición de código y UI">
             </div>
-            <div class="form-group">
-                <label for="email">Dirección de Correo Electrónico</label>
-                <input type="email" id="email" class="form-control" placeholder="tu@correo.com" required>
+            <div class="showcase-asset">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=80" alt="Espacio de trabajo multimedia">
             </div>
-            <div class="form-group">
-                <label for="message">Detalles del Proyecto Multimedia</label>
-                <textarea id="message" rows="5" class="form-control" placeholder="¿Qué piezas audiovisuales o necesidades de diseño buscas resolver?..." required></textarea>
+            <div class="showcase-asset">
+                <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=600&q=80" alt="Postproducción de video">
             </div>
-            <button type="submit" class="btn-primary btn-submit">Enviar Datos al Estudio</button>
-        </form>
+            <div class="showcase-asset">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80" alt="Estudio de diseño gráfico">
+            </div>
+        </div>
     </main>
 
     <footer class="footer-studio">
         <div class="footer-content">
             <div class="footer-manifesto">
                 <div class="logo-brand">Triade <span>Studio</span></div>
-                <p>Potenciamos la comunicación visual mediante la confluencia de diseño de vanguardia, tecnología audiovisual avanzada y la fuerza del storytelling moderno.</p>
+                <p>Potenciamos la comunicación visual corporativa mediante la confluencia de diseño de vanguardia, tecnología de edición avanzada y la fuerza del storytelling moderno.</p>
             </div>
             <div class="footer-links">
                 <h4>Explora</h4>
@@ -69,16 +113,16 @@
                 </ul>
             </div>
             <div class="footer-contact">
-                <h4>Contacto</h4>
+                <h4>Contacto Directo</h4>
                 <p>contacto@triadestudio.com</p>
                 <p>Tulcán, Ecuador</p>
             </div>
         </div>
         <div class="footer-bottom">
             <p>&copy; 2026 Triade Studio. Todos los derechos reservados.</p>
+            <p>Diseño & Estructura de Alta Fidelidad</p>
         </div>
     </footer>
 
-    <script src="JS/main.js"></script>
 </body>
 </html>
