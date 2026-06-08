@@ -1,0 +1,41 @@
+:root {
+    /* Paleta de Colores de Alta Fidelidad */
+    --bg-primary: #060b11;       /* Azul medianoche ultra oscuro */
+    --bg-secondary: #0d1622;     /* Azul noche intermedio para tarjetas */
+    --color-text: #ffffff;       /* Blanco puro para máxima lectura */
+    --color-muted: #94a3b8;      /* Gris plata sutil para descripciones */
+    
+    /* Colores de Contraste Activo (Oro / Ámbar Eléctrico) */
+    --color-accent: #ffb703;      /* Oro vibrante para botones de acción principal */
+    --color-accent-hover: #fb8500;/* Naranja oscuro para estados hover */
+    --color-border: rgba(255, 255, 255, 0.08);
+    
+    /* Tipografías Modernas */
+    --font-headings: 'Century Gothic', sans-serif;
+    --font-body: 'Century Gothic', sans-serif;
+    
+    /* Configuración de Layout */
+    --max-width: 1200px;
+    --border-radius: 12px;
+    --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    
+    /* Sombras de Enfoque */
+    --hero-overlay: linear-gradient(to bottom, rgba(6, 11, 17, 0.7) 0%, rgba(6, 11, 17, 0.95) 100%);
+    --shadow-accent: rgba(255, 183, 3, 0.25);
+}
+
+/* Reset Global Estricto para eliminar líneas por defecto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none !important; /* Elimina cualquier línea o subrayado indeseado de raíz */
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
